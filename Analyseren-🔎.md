@@ -31,6 +31,8 @@
 
 ### Teamcanvas 💪🏽
 
+Ons vernieuwde Teamcanvas, met informatie over ons gemaakte: afspraken, verwachtingen en doelen.
+
 ## Brainstorm 🧠
 ### Brainstormen (ideeën)💭
 

@@ -25,3 +25,5 @@
 ### User stories 👥
 
 ### Project-board 📋
+
+> Bekijk hier ons project board (planning) voor deze sprint: https://github.com/users/Nazneen05x/projects/6/views/1

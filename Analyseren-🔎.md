@@ -38,6 +38,10 @@ Ons vernieuwde Teamcanvas, met informatie over ons gemaakte: afspraken, verwacht
 
 ### Rayan:
 
+1. Een forum, waarbij gebruikers vragen kunnen stellen en iedereen erop kan reageren.
+2. een klein icoontje bovenaan de website, wat aangeeft hoeveel gebruikers er op dat moment op de website zijn.
+3. Chatbox waar ouders  Privé kunnen chatten met elkaar.
+
 ### Nazneen:
 
 1.

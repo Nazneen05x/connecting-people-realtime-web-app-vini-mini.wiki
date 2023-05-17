@@ -13,6 +13,22 @@
 
 ### Samenwerkingsafspraken 🤝🏽
 
+* Teams gebruiken om elkaar op de hoogte te houden (updates).
+* Whatsapp hoofd communicatiekanaal.
+* Maandag, woensdag en vrijdag stand-ups (overleg dagen).
+* Dinsdag en donderdag individueel aan de slag, einde van de dag in teams laten weten hoever je bent, hoe het is gegaan en wat je hebt gedaan.
+* Klaar met coderen? Alles gelijk pushen en pullen naar Github Desktop.
+* We gaan pas door als iedereen tevreden is.
+
+
+### Samenwerkingsafspraken🤝🏽 van vorige sprint (sprint 10)
+
+* Communicatiekanaal: WhatsApp en Microsoft teams.
+* Maandag, woensdag en donderdag meeting (stand-up) dagen.
+* Dinsdag en donderdag individueel werken aan je eingen onderdeel (Pagina, devices versies) van het project.
+* Na het coderen, gelijk de code pushen en pullen naar GitHub (desktop).
+
+
 ### Teamcanvas 💪🏽
 
 ## Brainstorm 🧠

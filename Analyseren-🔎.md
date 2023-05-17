@@ -36,7 +36,27 @@ Ons vernieuwde Teamcanvas, met informatie over ons gemaakte: afspraken, verwacht
 ## Brainstorm 🧠
 ### Brainstormen (ideeën)💭
 
+### Rayan:
+
+### Nazneen:
+
+1.
+2. 
+3.
+4.
+5.
+6.
+
+
+<img width="700" alt="" src="https://github.com/Nazneen05x/connecting-people-realtime-web-app-vini-mini/assets/112861261/2f3d6335-bf35-47f4-bb4a-3fb6930bce82">
+
+
+
 ### Morphological chart 📊
+
+### Rayan:
+
+### Nazneen:
 
 ## Planning 🗓️
 

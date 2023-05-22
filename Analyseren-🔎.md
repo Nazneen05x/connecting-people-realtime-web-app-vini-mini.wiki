@@ -31,7 +31,12 @@
 
 ### Teamcanvas 💪🏽
 
-Ons vernieuwde Teamcanvas, met informatie over ons gemaakte: afspraken, verwachtingen en doelen.
+Ons vernieuwde Teamcanvas, met informatie over ons gemaakte: afspraken, verwachtingen en doelen. 
+
+> Blauw gedrukte tekst is de nieuwe toegevoegde informatie (afspraken, verwachtingen en doelen).
+
+<img width="750" alt="" src="https://github.com/Nazneen05x/connecting-people-realtime-web-app-vini-mini/assets/112861261/38e0141e-d0b5-4701-b2e8-d01f90bc1624">
+
 
 ## Brainstorm 🧠
 ### Brainstormen (ideeën)💭

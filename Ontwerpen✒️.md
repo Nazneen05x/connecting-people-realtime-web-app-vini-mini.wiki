@@ -11,4 +11,4 @@
 ## ✨Figma Ontwerp - Desktop✨ 
 
 
-<img width="600" alt="Scherm­afbeelding 2023-05-25 om 10 05 29" src="https://github.com/Nazneen05x/connecting-people-realtime-web-app-vini-mini/assets/112861261/b506301f-9731-4606-8328-6e7c467c88ca">
+<img width="800" alt="Scherm­afbeelding 2023-05-25 om 11 28 55" src="https://github.com/Nazneen05x/connecting-people-realtime-web-app-vini-mini/assets/112861261/426ad56f-f00e-480c-aab1-5c07e879444f">

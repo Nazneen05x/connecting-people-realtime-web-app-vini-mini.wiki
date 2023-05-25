@@ -44,7 +44,7 @@ Ons vernieuwde Teamcanvas, met informatie over ons gemaakte: afspraken, verwacht
 ### Rayan:
 
 1. Een forum, waarbij gebruikers vragen kunnen stellen en iedereen erop kan reageren.
-2. een klein icoontje bovenaan de website, wat aangeeft hoeveel gebruikers er op dat moment op de website zijn.
+2. Een klein icoontje bovenaan de website, wat aangeeft hoeveel gebruikers er op dat moment op de website zijn.
 3. Chatbox waar ouders  Privé kunnen chatten met elkaar.
 
 <img width="700" alt="" src="https://github.com/Nazneen05x/connecting-people-realtime-web-app-vini-mini/assets/112861261/c0da3728-bcf0-4869-9877-0138f6324cb6">

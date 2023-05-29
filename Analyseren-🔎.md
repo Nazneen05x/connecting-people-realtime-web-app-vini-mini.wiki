@@ -68,7 +68,15 @@ Ons vernieuwde Teamcanvas, met informatie over ons gemaakte: afspraken, verwacht
 
 ### Rayan:
 
+<img width="700" alt="" src="https://github.com/Nazneen05x/connecting-people-realtime-web-app-vini-mini/assets/112861261/4c68ca28-694f-437c-a8b6-42e1794c17e0">
+
+
 ### Nazneen:
+
+<img width="700" alt="" src="https://github.com/Nazneen05x/connecting-people-realtime-web-app-vini-mini/assets/112861261/f387dd57-09ed-4d3c-bf48-f623388afc14">
+
+<img width="700" alt="" src="https://github.com/Nazneen05x/connecting-people-realtime-web-app-vini-mini/assets/112861261/4db11e08-e54a-4657-b706-4f6f1b002f62">
+
 
 ## Planning 🗓️
 

@@ -32,3 +32,6 @@ In deze leertaak zijn we eigenlijk vooral bezig geweest met het bouwen van de ch
   </section>
 </main>
 ```
+<img width="350" height="auto" alt="Schermafbeelding 2023-06-01 om 11 24 41" src="https://github.com/Nazneen05x/connecting-people-realtime-web-app-vini-mini/assets/112861069/38715174-3d99-4f32-bf3d-a518e2151e87">
+
+

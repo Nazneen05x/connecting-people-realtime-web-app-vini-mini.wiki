@@ -2,7 +2,7 @@
 
 De website is volledig responsive door het gebruik van media-queries en flexbox 
 
-<img width="401" alt="Schermafbeelding 2023-06-01 om 11 06 04" src="https://github.com/Nazneen05x/connecting-people-realtime-web-app-vini-mini/assets/112861069/d2de3aaf-fe42-4635-9aba-421486778ce3">
+<img width="300" height="auto" alt="Schermafbeelding 2023-06-01 om 11 06 04" src="https://github.com/Nazneen05x/connecting-people-realtime-web-app-vini-mini/assets/112861069/d2de3aaf-fe42-4635-9aba-421486778ce3">
 
 
 # Toegankelijkheid 

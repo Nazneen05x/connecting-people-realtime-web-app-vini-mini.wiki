@@ -18,4 +18,6 @@ Zonder muis ben ik door de website heen gelopen om te kijken of alles bereikbaar
 
 # Presentatie opdrachtgever
 
-We hebben ons werk gepresenteerd aan de opdrachtgever. We hebben wat feedback en complimenten gekregen, waar we issues van hebben aangemaakt. Deze issues gaan we gebruiken bij ons volgende project. 
+We hebben ons werk gepresenteerd aan de opdrachtgever. We hebben wat feedback en complimenten gekregen, waar we issues van hebben aangemaakt. Deze issues gaan we gebruiken bij ons volgende project.
+
+![7da68c3d-d08f-4c55-9932-d6294363f00a](https://github.com/Nazneen05x/connecting-people-realtime-web-app-vini-mini/assets/112861069/c61396bd-54e4-446e-bf8a-c014d932517e) 

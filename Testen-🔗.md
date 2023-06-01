@@ -15,6 +15,12 @@ Onze website is zoals de afgelopen keren toegankelijk. Buiten het terugkerende p
 
 Zonder muis ben ik door de website heen gelopen om te kijken of alles bereikbaar is, dat is zeker het geval. 
 
+# Performance
+We hebben ook een performance test gedaan, daar kwam deze score uit. 
+
+<img width="600" height="auto" alt="Schermafbeelding 2023-06-01 om 11 34 23" src="https://github.com/Nazneen05x/connecting-people-realtime-web-app-vini-mini/assets/112861069/7fb36227-1710-4bb5-9f19-75d58111653f">
+
+
 
 # Presentatie opdrachtgever
 

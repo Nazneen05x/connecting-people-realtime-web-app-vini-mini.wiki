@@ -52,12 +52,12 @@ Ons vernieuwde Teamcanvas, met informatie over ons gemaakte: afspraken, verwacht
 
 ### Nazneen:
 
-1.
-2. 
-3.
-4.
-5.
-6.
+1.  Verschillende chatbots, met verschillende onderwerpen. Waar je kunt kletsen of vragenstellen met andere ouders.
+2.  Een persoonlijk platform, waarmee je in contact kunt komen met andere ouders.
+3.  Een basic chatbot, waar je terecht kunt voor vragen.
+4.  Een chatbot per product, dus bij vragen over pinda. Kan je bij de chatbox pinda.
+5.  Best match platform. Je wordt gematcht met een ouder.
+6. Een popup (animatie) dat aangeeft, dat iemand een product heeft gekocht.
 
 
 <img width="700" alt="" src="https://github.com/Nazneen05x/connecting-people-realtime-web-app-vini-mini/assets/112861261/2f3d6335-bf35-47f4-bb4a-3fb6930bce82">
